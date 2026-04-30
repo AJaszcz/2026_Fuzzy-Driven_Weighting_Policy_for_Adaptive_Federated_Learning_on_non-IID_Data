@@ -11,7 +11,7 @@
 
 This repository contains the source code related to the paper:
 
-**_Fuzzy-Driven Weighting Policy for Adaptive Federated Learning on non-IID Data  _**
+**_Fuzzy-Driven Weighting Policy for Adaptive Federated Learning on non-IID Data_**
 
 to be presented at the **FUZZ-IEEE 2026 (IEEE International Conference on Fuzzy Systems)**.
 

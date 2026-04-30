@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Fuzzy-Driven Weighting Policy for Adaptive Federated Learning on non-IID Data"
+authors:
+  - family-names: "Jaszcz"
+    given-names: "Antoni"
+    orcid: "https://orcid.org/0000-0002-8997-0331"
+  - family-names: "Połap"
+    given-names: "Dawid"
+    orcid: "https://orcid.org/0000-0003-1972-5979"
+  - family-names: "Prokop"
+    given-names: "Katarzyna"
+    orcid: "https://orcid.org/0000-0002-3830-6182"
+  - family-names: "Woźniak"
+    given-names: "Marcin"
+    orcid: "https://orcid.org/0000-0002-9073-5347"
+  - family-names: "Brociek"
+    given-names: "Rafał"
+    orcid: "https://orcid.org/0000-0002-7255-6951"
+    
+license: "CC BY 4.0"
+url: "https://github.com/AJaszcz/2026_Fuzzy-Driven_Weighting_Policy_for_Adaptive_Federated_Learning_on_non-IID_Data"
+message: "Please cite this dataset and the associated paper when it becomes available (to be presented at FUZZ-IEEE 2026 (IEEE International Conference on Fuzzy Systems)."
